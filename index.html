@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Bharath V, test automation</title>
+<meta name="claude:search" content="Freelance portfolio of a senior quality engineer offering Playwright and Robot Framework test automation. Visitors can paste a failing test log into a working triage tool, compare one checkout test in two frameworks, and read services, prices and work history. Cobalt blue and white, like an engineering datasheet. Also: QA consultant website, SDET portfolio, hire me page.">
+<meta name="description" content="Senior quality engineer in Bengaluru. Playwright and Robot Framework suites built, repaired and maintained.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#0b0e1a,#eef1ff);--dim:light-dark(#4a5068,#a9b1cc);--zone:light-dark(#eef2ff,#131a30);--line:light-dark(#cbd3ee,#2b3557);--hero:light-dark(#1240e0,#0f2fa8);--link:light-dark(#1240e0,#8fa8ff);--hit:#ffd84d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.4vw,52px)}h2{font-size:clamp(27px,3vw,38px)}h3{font-size:20px;line-height:1.25}
+p{margin:0;max-width:66ch}a{color:var(--link)}
+.band{padding:clamp(40px,5vw,72px) max(5vw,16px)}.band>*{max-width:1240px;margin-inline:auto}
+.zone{background:var(--zone)}
+.hero{background:var(--hero);color:#fff;padding-top:0}.hero a{color:#fff}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;padding-block:10px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
+nav b{margin-right:auto;font:600 19px "Space Grotesk",sans-serif}
+.intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 48px;align-items:end;padding-block:clamp(20px,3vw,40px) 30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border:0;border-radius:4px;background:var(--hero);color:#fff;font:600 16px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.hero a.btn{background:#fff;color:#1240e0;margin-top:16px}
+:focus-visible{outline:3px solid var(--hit);outline-offset:2px}
+#tool{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:var(--bg);color:var(--ink);border-radius:6px;overflow:hidden}
+#tool>div{padding:clamp(16px,2vw,26px)}#tool>div+div{background:var(--zone)}
+label{font-weight:600}
+#picks{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#picks button{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:none;color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer}
+#picks button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+textarea{display:block;width:100%;height:330px;padding:12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);font:16px/1.5 "JetBrains Mono",Consolas,monospace;resize:vertical}
+small{display:block;margin-top:10px;font-size:14px;color:var(--dim)}
+#verdict{font-size:30px;margin:2px 0 6px}
+.row{display:grid;grid-template-columns:10.2em minmax(0,1fr) 1.5em;gap:10px;align-items:center;font-size:15px;margin-top:7px}
+.bar{height:14px;background:var(--line)}.bar i{display:block;height:100%;background:var(--link)}
+#why{margin:16px 0 0;padding:0;list-style:none;font-size:15px}#why li{padding:8px 0;border-top:1px solid var(--line)}
+mark{background:var(--hit);color:#0b0e1a;font:14px "JetBrains Mono",Consolas,monospace;padding:1px 5px;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;align-items:start}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:30px;border-top:3px solid var(--ink)}
+.three>div{display:flex;flex-direction:column;gap:12px;padding:22px 24px 26px;border-left:1px solid var(--line)}.three>div:first-child{padding-left:0;border:0}
+.big{font-size:clamp(34px,4vw,48px)}.big span{font:400 16px Inter,sans-serif;color:var(--dim)}
+ul{margin:0;padding-left:1.1em}li+li{margin-top:5px}#why li{margin:0}
+.run{display:flex;align-items:center;height:64px;padding:0 16px;margin-top:10px;font-weight:600;white-space:nowrap}
+.code{border:1px solid var(--line);border-radius:6px;background:var(--bg);margin-top:26px;overflow:hidden}
+.code header{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;padding:8px 8px 8px 16px;border-bottom:1px solid var(--line)}
+.code button,.copy{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:none;color:inherit;font:500 15px Inter,sans-serif;cursor:pointer}
+pre{margin:0;padding:16px;overflow-x:auto;font:13.5px/1.6 "JetBrains Mono",Consolas,monospace}
+.job{display:grid;grid-template-columns:11em minmax(0,1fr);gap:4px 28px;padding:18px 0;border-top:1px solid var(--line)}.job p{color:var(--dim);margin-top:4px}
+.end{background:var(--hero);color:#fff}.end .mail{font:600 clamp(19px,2.4vw,31px)/1.2 "Space Grotesk",sans-serif;color:#fff;overflow-wrap:anywhere}
+.end .copy{border-color:#fff;margin-top:16px}footer{font-size:14px;padding:20px max(5vw,16px);color:var(--dim)}
+@media(max-width:820px){.intro,#tool,.two,.three{grid-template-columns:minmax(0,1fr)}.three>div,.three>div:first-child{padding:22px 0;border:0;border-bottom:1px solid var(--line)}}
+@media(max-width:560px){.job{grid-template-columns:minmax(0,1fr)}textarea{height:210px}nav b{width:100%;padding-top:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="band hero" id="top">
+ <nav><b>Bharath V</b><a href="#services">Services</a><a href="#work">Work</a><a href="#code">Code</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+ <div class="intro">
+  <h1>Test automation that tells you what actually broke</h1>
+  <div><p>I build, repair and maintain Playwright and Robot Framework suites. 15+ years in software testing, including HCL and Oracle. Based in Bengaluru.</p><a class="btn" href="#contact">Discuss your suite</a></div>
+ </div>
+ <section id="tool" aria-label="Failure triage tool">
+  <div><label for="log">Paste a failing test log</label>
+   <div id="picks"></div>
+   <textarea id="log" spellcheck="false"></textarea>
+   <small>The example logs are made up. Anything you paste stays in your browser.</small></div>
+  <div aria-live="polite"><span>Most likely cause</span><h2 id="verdict"></h2><p id="next"></p><div id="bars"></div><ul id="why"></ul>
+   <small>Bars show evidence points. This demo uses simple text rules. On a real suite I also check traces, screenshots, retries and source code.</small></div>
+ </section>
+</header>
+
+<section class="band" id="services"><h2>Three ways to work together</h2>
+ <div class="three">
+  <div><h3>Suite health check</h3><div class="big">$400 <span>fixed price</span></div><p>For a suite that is slow, flaky or no longer trusted.</p>
+   <ul><li>Review of structure, locators, waits and test data</li><li>Recent failures sorted by cause</li><li>Written list of fixes, ranked by impact</li><li>A call to walk through the findings</li></ul></div>
+  <div><h3>Playwright starter suite</h3><div class="big">$1,400 <span>fixed price</span></div><p>For a product with little or no browser automation.</p>
+   <ul><li>Up to 12 critical user journeys in TypeScript</li><li>Page objects, test data and clear reports</li><li>Running in your CI pipeline</li><li>Handover notes your developers can follow</li></ul></div>
+  <div><h3>Suite care</h3><div class="big">$800 <span>a month, up to 20 hours</span></div><p>For a team without a dedicated automation engineer.</p>
+   <ul><li>Failures triaged and broken tests repaired</li><li>New tests for new features</li><li>Release regression support</li><li>Short monthly report on suite health</li></ul></div>
+ </div>
+ <p style="margin-top:22px">Moving from Robot Framework or Selenium to Playwright? Start with a health check. It shows what to move, what to rewrite and what to delete, and I quote the migration from there.</p>
+</section>
+
+<section class="band zone" id="work"><div class="two">
+ <div><h2>About 60% less test run time</h2><p style="margin-top:16px">In my current role I introduced parallel execution with Pabot to an end-to-end Robot Framework suite. Feedback reached the team sooner and the test machines were better used.</p></div>
+ <div><div class="run" style="background:var(--line)">Before: 100%</div><div class="run" style="background:var(--hero);color:#fff;width:40%">After: ~40%</div></div>
+ </div>
+ <div class="three">
+  <div><h3>Failure triage with AI</h3><p>Workflows that read reports, logs, screenshots, traces and source code, then separate automation defects, flaky tests, product bugs and environment failures.</p></div>
+  <div><h3>From requirement to test</h3><p>Jira acceptance criteria become traceable manual cases, and those become Robot Framework or Playwright tests with page objects, data and assertions.</p></div>
+  <div><h3>Guardrails on every fix</h3><p>AI is not allowed to turn a test green by weakening it. Assertions, coverage and product defects stay visible. Local models keep sensitive data on the machine.</p></div>
+ </div>
+</section>
+
+<section class="band" id="code"><h2>One checkout test, two frameworks</h2><p style="margin-top:14px">Both versions buy a backpack on Saucedemo, a public practice shop, and check the total including tax. I work in either framework, so you keep the one your team knows.</p>
+ <div class="two" style="gap:0 24px">
+ <div class="code"><header><b>Playwright, TypeScript</b><button type="button" data-c="pw">Copy</button></header><pre id="pw" tabindex="0">import { test, expect } from '@playwright/test';
+
+test('a shopper can complete checkout', async ({ page }) => {
+  await page.goto('https://www.saucedemo.com/');
+  await page.getByPlaceholder('Username').fill('standard_user');
+  await page.getByPlaceholder('Password').fill('secret_sauce');
+  await page.getByRole('button', { name: 'Login' }).click();
+
+  await page.locator('#add-to-cart-sauce-labs-backpack').click();
+  await page.locator('.shopping_cart_link').click();
+  await expect(page.locator('.inventory_item_name'))
+    .toHaveText('Sauce Labs Backpack');
+
+  await page.getByRole('button', { name: 'Checkout' }).click();
+  await page.getByPlaceholder('First Name').fill('Test');
+  await page.getByPlaceholder('Last Name').fill('Shopper');
+  await page.getByPlaceholder('Zip/Postal Code').fill('560001');
+  await page.getByRole('button', { name: 'Continue' }).click();
+
+  await expect(page.locator('.summary_total_label'))
+    .toHaveText('Total: $32.39');
+  await page.getByRole('button', { name: 'Finish' }).click();
+  await expect(page.getByText('Thank you for your order!')).toBeVisible();
+});</pre></div>
+ <div class="code"><header><b>Robot Framework, main test</b><button type="button" data-c="rf">Copy</button></header><pre id="rf" tabindex="0">*** Test Cases ***
+A Shopper Can Complete Checkout
+    Log In As    standard_user    secret_sauce
+    Click When Ready    id:add-to-cart-sauce-labs-backpack
+    Click When Ready    css:.shopping_cart_link
+    Wait Until Element Contains    css:.inventory_item_name    Sauce Labs Backpack
+    Click When Ready    id:checkout
+    Enter Delivery Details    Test    Shopper    560001
+    Wait Until Element Contains    css:.summary_total_label    Total: $32.39
+    Click When Ready    id:finish
+    Wait Until Page Contains    Thank you for your order!
+
+*** Keywords ***
+Click When Ready
+    [Arguments]    ${locator}
+    Wait Until Element Is Visible    ${locator}
+    Click Element    ${locator}
+
+# The login and delivery keywords
+# are left out here for length.</pre></div></div>
+</section>
+
+<section class="band zone" id="experience"><h2>Where I learned this</h2><div id="jobs" style="margin-top:26px"></div>
+ <div class="two" style="margin-top:26px"><div><h3>Tools</h3><p style="margin-top:8px">Playwright, TypeScript, Python, Robot Framework, Selenium, Pabot, Postman, JMeter, BrowserStack, Jenkins, GitHub, GitLab, Jira, Xray, Ollama, Cursor</p></div>
+ <div><h3>Certifications and education</h3><p style="margin-top:8px">Professional Scrum Master I, Scrum.org, 2020. Certified Scrum Master, Scrum Alliance, 2019. MBA, Bangalore Institute of Technology. B.Tech. in Computer Science, East West Institute of Technology.</p></div></div>
+</section>
+
+<section class="band end" id="contact"><div class="two"><div><h2>Tell me what is failing</h2><p style="margin-top:14px">Include the framework, the rough number of tests, where they run, and what bothers you most. Please leave out passwords and customer data.</p></div>
+ <div><a class="mail" id="mail" href="mailto:direct2bharathkumar@gmail.com?subject=Test%20automation%20enquiry">direct2bharathkumar@gmail.com</a><br><button class="copy" type="button" data-c="mail">Copy email address</button><p style="margin-top:18px">Code on GitHub: <a href="https://github.com/bharathkumar-venkatesh" style="color:#fff">github.com/bharathkumar-venkatesh</a></p></div></div></section>
+<footer>Bharath V, Bengaluru, India (UTC+5:30)</footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+const causes={product:['Product bug','Report it. Leave the test failing until the product is fixed.'],automation:['Automation defect','Fix the locator or the test step. Keep the assertion as it is.'],flaky:['Flaky test','Find the timing or data dependency before adding any retry.'],env:['Environment failure','Restore the service, then rerun. Do not edit the test.']};
+const rules=[
+[/ECONNREFUSED|ENOTFOUND|ERR_NAME_NOT_RESOLVED|ERR_CONNECTION_\w+|SessionNotCreated\w*/i,'env',4,'The test never reached the application'],
+[/\b50[234]\b[^\n]*/,'env',3,'A gateway or upstream service was down'],
+[/strict mode violation|resolved to \d+ elements/i,'automation',4,'The locator matches more than one element'],
+[/NoSuchElement\w*|element\(s\) not found|did not match any elements/i,'automation',3,'The element was not found'],
+[/waiting for (locator|getBy)[^\n]*/i,'automation',2,'The step timed out waiting for a locator'],
+[/StaleElement\w*|element was detached[^\n]*/i,'flaky',3,'The page re-rendered during the step'],
+[/passed on retry[^\n]*|retry #?\d+[^\n]*passed/i,'flaky',4,'Same code, different result'],
+[/Expected[^\n]*:[^\n]*\n\s*Received[^\n]*:[^\n]*/i,'product',3,'The page loaded but showed the wrong value'],
+[/\b500\b[^\n]*|Internal Server Error/i,'product',3,'The application itself returned an error'],
+[/failed on (every|all)[^\n]*/i,'product',1,'The failure repeats every time']];
+const samples=[
+['Wrong total',"checkout.spec.ts: order total includes tax\n\nError: expect(locator).toHaveText(expected)\n  Expected string: \"Total: $32.39\"\n  Received string: \"Total: $29.99\"\n\nretry #1 failed, retry #2 failed\nfailed on every attempt"],
+['Button not found',"cart.spec.ts: shopper can remove an item\n\nError: locator.click: strict mode violation:\n  getByRole('button', { name: 'Remove' })\n  resolved to 3 elements\n\nwaiting for getByRole('button', { name: 'Remove' })"],
+['Passed on retry',"filter.robot: sort products by price\n\nStaleElementReferenceException:\n  element is not attached to the page document\n\nattempt 1 failed\npassed on retry after 2.1s"],
+['Site unreachable',"login.spec.ts: user can sign in\n\nError: page.goto: net::ERR_CONNECTION_REFUSED\n  at https://staging.example.com/login\n\n41 other tests failed in the same minute"]];
+const log=$('log');
+const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+function triage(text){
+ const pts={product:0,automation:0,flaky:0,env:0},hits=[];
+ for(const [re,cause,n,why] of rules){const m=text.match(re);if(m){pts[cause]+=n;hits.push([m[0].trim().replace(/\s+/g,' ').slice(0,90),why])}}
+ const s=Object.entries(pts).sort((a,b)=>b[1]-a[1]);
+ return{pts,hits,top:s[0][1]>=2&&s[0][1]>s[1][1]?s[0][0]:null};
+}
+function draw(){
+ const r=triage(log.value),c=causes[r.top];
+ $('verdict').textContent=c?c[0]:'Needs a person';
+ $('next').textContent=c?c[1]:'The log has too little evidence, or it points two ways. A wrong guess here would cost more than a closer look.';
+ const max=Math.max(6,...Object.values(r.pts));
+ $('bars').replaceChildren(...Object.keys(causes).map(k=>{const d=el('div',null,'row'),b=el('div',null,'bar'),i=el('i');i.style.width=r.pts[k]/max*100+'%';b.append(i);d.append(el('span',causes[k][0]),b,el('b',r.pts[k]));return d}));
+ $('why').replaceChildren(...r.hits.map(h=>{const li=el('li');li.append(el('mark',h[0]),el('div',h[1]));return li}));
+ [...$('picks').children].forEach((b,i)=>b.setAttribute('aria-pressed',samples[i][1]===log.value));
+}
+$('picks').append(...samples.map(s=>{const b=el('button',s[0]);b.type='button';b.onclick=()=>{log.value=s[1];draw()};return b}));
+log.addEventListener('input',draw);
+$('jobs').innerHTML=[
+['2022 to present','Quality Engineer IV, government technology software company','Owns automation framework design and upkeep, AI-assisted testing workflows, CI regression runs and release testing.'],
+['2016 to 2022','Test Lead, HCL Technologies','Selenium, Robot Framework and Python automation for web and client-server applications. Led junior testers.'],
+['2013 to 2016','Senior Quality Assurance Engineer, Oracle India','Functional, integration, regression and release testing.'],
+['2011 to 2013','Test Analyst, ANZ Operations & Technology, then Consultant, Capgemini India',''],
+['2006 to 2007','Software Engineer, Patni Computers','']
+].map(([d,t,p])=>`<div class="job"><b>${d}</b><div><h3>${t.replace('&','&amp;')}</h3>${p?`<p>${p}</p>`:''}</div></div>`).join('');
+document.querySelectorAll('[data-c]').forEach(b=>{const was=b.textContent;b.onclick=async()=>{try{await navigator.clipboard.writeText($(b.dataset.c).textContent);b.textContent='Copied'}catch{getSelection().selectAllChildren($(b.dataset.c));b.textContent='Selected, press Ctrl+C'}setTimeout(()=>b.textContent=was,2000)}});
+const hot=window.claude?.hot,start=d=>{log.value=typeof d?.log==='string'?d.log:samples[0][1];draw()};
+hot?.snapshot?.(()=>({log:log.value}));
+hot?.ready?hot.ready(start):start(hot?.data);
+}</script>
+</body></html>
